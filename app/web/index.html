@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/mark.svg"><link rel="stylesheet" href="/style.css">
+<title>Akshar · Hindi PDF to EPUB</title>
+<script src="/app.js" defer></script>
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+<symbol id="up" viewBox="0 0 24 24"><path d="M12 15V3m-5 5 5-5 5 5M4 15v5h16v-5"/></symbol>
+<symbol id="file" viewBox="0 0 24 24"><path d="M5 3h9l5 5v13H5zM14 3v6h5M9 13h6m-6 4h5"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M5 18V5q0-2 2-2h12v14H8q-3 0-3 2t3 2h11M9 3v14m4-10h3"/></symbol>
+<symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2"/></symbol>
+</svg>
+<header><div class="wrap bar"><div class="brand"><img src="/mark.svg" alt="">Akshar</div>
+<div class="local"><svg><use href="#lock"/></svg>Runs on this computer</div></div></header>
+<main class="wrap">
+<div class="intro"><div><h1>Hindi PDF to EPUB</h1>
+<p>Turn your Hindi books into reflowable text for Kindle.</p></div>
+<button class="help" id="help">Reading on Kindle <span>↗</span></button></div>
+<section id="drop" aria-label="Add PDF books">
+<svg viewBox="0 0 176 112" class="art" aria-hidden="true" fill="none">
+<g stroke="#3d3356" stroke-width="2.3" stroke-linejoin="round">
+<path d="M17 27q39-9 71 14 35-23 71-14l6 68q-36-7-69 7h-16Q48 87 10 95Z" fill="#797094"/>
+<path d="M19 22q39-7 69 15 29-22 69-15l4 66q-32-6-73 11-33-17-73-11Z" fill="#fed5a2"/>
+<path d="M26 14q32-2 62 20v64Q58 78 21 81Z" fill="#fffdf6"/>
+<path d="M150 14q-32-2-62 20v64q30-20 67-17Z" fill="#fff8e8"/>
+<path d="M88 34v63" stroke="#79677f"/>
+<path d="M102 42q15-8 32-9m-32 20q18-9 35-9m-35 20q12-7 24-7m-24 18q14-7 22-7" stroke="#baaaa6"/>
+<path d="M128 86V64l12-3v24l-6-4z" fill="#eb9667"/>
+</g><text x="39" y="63" font-size="32" font-family="Nirmala UI, sans-serif" fill="#433756" lang="hi">अ</text>
+<path d="M77 12l-3-8m14 10V2m11 10 3-8" stroke="#b1683c" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
+<div><h2>Drop your PDFs here</h2><p>Choose one or more books · Up to 512 MB each</p></div>
+<button class="primary" id="pick"><svg><use href="#up"/></svg>Choose PDFs</button>
+<input type="file" id="files" multiple accept=".pdf,application/pdf" hidden>
+</section>
+<div class="settings">
+<label class="toggle"><input type="checkbox" id="ocr"><span></span>Use OCR for scanned pages</label>
+<span id="hint">Off by default. Unreadable pages stay as images.</span></div>
+<div id="error" role="alert" hidden></div>
+<section id="pending" hidden><div class="head"><h2>Ready to convert</h2><button id="clear" class="quiet">Clear selection</button></div>
+<div class="panel" id="queue"></div><div class="actions"><button id="convert" class="primary">Convert to EPUB</button></div></section>
+<section class="library"><div class="head"><h2>Your books <span id="count"></span></h2><a class="quiet" id="all" hidden><svg><use href="#down"/></svg>Download all</a></div>
+<div id="jobs" class="panel" aria-live="polite"><p class="empty">Loading books…</p></div></section>
+<footer>The first PDF page supplies the cover. Converted books stay in the project’s output folder.</footer>
+</main>
+<dialog id="tips"><form method="dialog"><button class="close" aria-label="Close">×</button><h2>Reading on Kindle</h2></form>
+<ol><li>Download the EPUB. If you downloaded a ZIP, extract the books first.</li>
+<li>Open the review for pages preserved as images or read with OCR. Images keep their original layout when you change text size.</li>
+<li>Use <a href="https://www.amazon.com/sendtokindle" target="_blank" rel="noopener noreferrer">Send to Kindle</a> to send the EPUB to your reader.</li></ol>
+<p>Only that last step sends the book to Amazon.</p></dialog>
+</body></html>

@@ -1,0 +1,15 @@
+# Local Python virtual environment and caches
+app/.venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Temporary scratch and test artifacts
+app/tmp/
+
+# Generated books, uploads, and audit outputs
+output/
+
+# Environment / secrets (safety)
+.env
+.env.*

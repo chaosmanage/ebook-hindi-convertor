@@ -1,0 +1,4 @@
+PyMuPDF==2.3
+fonttools==4.69.1
+lxml==6.2.1
+tesserocr==2.13.0
